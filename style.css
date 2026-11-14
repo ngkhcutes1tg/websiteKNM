@@ -1,0 +1,92 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background-color: #90EE90;
+    min-height: 100vh;
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.header {
+    background-color: #ffccff;
+    padding: 15px 0;
+}
+.navBar {
+    margin-left: 40px;
+    display: flex;
+    gap: 10%;
+}
+.navLinks {
+    display: flex;
+    gap: 30px;
+}
+.navLinks li{
+    list-style: none; 
+}
+.header a {
+    text-decoration: none;
+    color: black;
+}
+.navLinks a:hover {
+    color: #e6a800;
+}
+.members {
+    width: 700px;
+    text-align: center;
+    margin: 20px 0;
+    margin-left: 20px;
+    background-color: #00FF7F;
+    height: fit-content;
+    border: 2px solid lightgreen;
+    box-shadow: 1px 1px 4px rgb(47, 168, 79);
+}
+.members li {
+    margin: 20px 0;
+}
+strong {
+    margin-bottom: 10px;
+}
+.members > hr {
+    margin: 0 2%;
+    border: 0;
+    height: 2px; 
+    background: radial-gradient(rgba(255, 195, 165, 1), transparent);
+}
+.members li {
+    list-style: none;
+}
+.members h3 {
+    color: #20B2AA;
+}
+.footer {
+    background-color: #f4f8fa;
+    display: flex;
+    align-items: center;
+    padding: 15px 32px;
+    gap: 35%;
+}
+.main {
+    display: flex;
+    justify-content: space-between;
+}
+.mainContent {
+    flex: 1;
+}
+.sideBar {
+    width: 700px;
+}
+.bolt p::after, .bolt p::before {
+    content: "";
+    display: inline-block;
+    width: 40%;
+    height: 1px;
+    background-color: #82ffb1;
+    margin: 0 2%;
+    margin-bottom: 5px;
+}
+.memberTop *{
+    margin: 15px;
+}
