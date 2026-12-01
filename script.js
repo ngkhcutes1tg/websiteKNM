@@ -209,7 +209,6 @@ heart.addEventListener('click', () => {
   const liked = !heart.classList.contains('liked');
   heart.classList.toggle('liked', liked);
   heart.setAttribute('aria-pressed', String(liked));
-  $('#heartMessage').textContent = liked ? 'Cảm ơn bạn đã ủng hộ!' : '';
 });
 
 // Message dialog.
