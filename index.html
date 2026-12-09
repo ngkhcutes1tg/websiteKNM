@@ -11,6 +11,10 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
   <script defer src="script.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+
 </head>
 <body>
   <div class="site-shell" id="trang-chu">
@@ -54,28 +58,11 @@
             <div><dt>1</dt><dd>mục tiêu: đường an toàn hơn</dd></div>
           </dl>
         </div>
-
+        <video class="viewfinder-video" src="assets/greenGuardVision.mp4" poster="assets/greenGuardVision.png"
+        autoplay muted loop playsinline
+        aria-label="Video minh họa Green Guard Vision đang nhận diện rủi ro trên đường"></video>
         <figure class="viewfinder" aria-label="Minh họa giao diện nhận diện của Green Guard Vision">
-          <svg viewBox="0 0 560 400" role="img" aria-label="Khung hình camera với các ô nhận diện xe máy, ô tô và người đi bộ">
-            <defs>
-              <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16302a"/><stop offset="1" stop-color="#0f211c"/></linearGradient>
-            </defs>
-            <rect width="560" height="400" fill="url(#sky)"/>
-            <path d="M0 150h560" stroke="#23463c" stroke-width="1"/>
-            <path d="M200 150 20 400H540L360 150Z" fill="#0a1512"/>
-            <path d="M280 150V400" stroke="#2f5a4c" stroke-width="3" stroke-dasharray="16 22"/>
-            <path d="M200 150 20 400M360 150 540 400" stroke="#2f5a4c" stroke-width="2"/>
-            <g class="det det-car"><rect x="236" y="168" width="88" height="66" rx="3"/><path d="M236 190h88" /><text x="236" y="161">Ô tô · 0.97</text></g>
-            <g class="det det-bike"><rect x="372" y="232" width="62" height="74" rx="3"/><text x="372" y="225">Xe máy · 0.93</text></g>
-            <g class="det det-warn"><rect x="124" y="250" width="44" height="92" rx="3"/><text x="124" y="243">Người đi bộ · 0.95</text></g>
-            <rect class="scan" x="0" y="0" width="560" height="3"/>
-          </svg>
-          <figcaption class="alert-card">
-            <span class="alert-icon" aria-hidden="true">!</span>
-            <span><strong>Cảnh báo sớm</strong><br />Người đi bộ phía trước bên trái, cách khoảng 12 m</span>
-          </figcaption>
-        </figure>
-      </section>
+     </section>
 
       <section class="how" id="cach-hoat-dong" aria-labelledby="howHeading">
         <h2 id="howHeading">Từ hình ảnh đến cảnh báo trong ba bước</h2>
@@ -117,6 +104,11 @@
           <button class="strip-scroll" id="scrollRight" aria-label="Cuộn danh sách sang phải">›</button>
         </div>
       </section>
+
+      <section class="document" style>
+        <h1>Khu vực biên bản</h1>
+        <a href="bienBanThanhLapNhom.pdf" style="text-decoration: none; color: #d35400">Biên bản thành lập nhóm 7</a>
+      </section>
     </main>
 
     <footer class="site-footer"><span>© Green Guard Vision · Đồ án của Nhóm 7</span><button type="button" class="nav-link-button" data-open-message>Lời nhắn từ nhóm</button></footer>
@@ -125,7 +117,7 @@
   <dialog class="note-modal" id="noteModal" aria-labelledby="noteTitle">
     <button class="modal-close" id="closeMessage" aria-label="Đóng lời nhắn">×</button>
     <h2 id="noteTitle">Lời nhắn từ Nhóm 7</h2>
-    <p>Green Guard Vision là kết quả của mười một tuần cả nhóm cùng thiết kế, thử nghiệm và hoàn thiện. Cảm ơn thầy cô và mọi người đã đồng hành cùng chúng mình.</p>
+    <p>Green Guard Vision là kết quả của mười một tuần cả nhóm cùng thiết kế, thử nghiệm và hoàn thiện, với mục tiêu truyền tải thông điệp về an toàn giao thông. Cảm ơn thầy cô và mọi người đã đồng hành cùng chúng mình.</p>
     <p class="modal-signature">Nhóm 7</p>
   </dialog>
 </body>
