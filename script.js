@@ -7,40 +7,40 @@ const members = [
   {
     name: 'Kiều Gia Huy', shortName: 'Gia Huy',
     role: 'Nhóm trưởng · Quản lý dự án',
-    description: 'Điều phối tiến độ 11 tuần của đồ án và kết nối các mảng việc của nhóm. Chịu trách nhiệm định hướng sản phẩm.',
-    tags: ['QUẢN LÝ', 'ĐIỀU PHỐI', 'ĐỊNH HƯỚNG'],
+    description: 'Điều phối tiến độ và kết nối các mảng việc của nhóm',
+    tags: [],
     photo: 'assets/member-01.jpg',
     fallback: 'assets/member-01.jpg'
   },
   {
     name: 'Hà Hoàng Hiệp', shortName: 'Hoàng Hiệp',
-    role: 'Phát triển AI · Nhận diện',
-    description: 'Huấn luyện và tinh chỉnh mô hình nhận diện phương tiện, người đi bộ trên hình ảnh giao thông thực tế.',
-    tags: ['AI', 'THỊ GIÁC MÁY TÍNH', 'HUẤN LUYỆN'],
+    role: 'Thành viên · Hậu cần',
+    description: 'Chọn cảnh quay, chuẩn bị máy quay, điều phối thời gian',
+    tags: [],
     photo: 'assets/member-02.jpg',
     fallback: 'assets/member-02.jpg'
   },
   {
     name: 'Trần Quốc Tiến', shortName: 'Quốc Tiến',
-    role: 'Phần cứng · Camera & cảm biến',
-    description: 'Lắp ráp, hiệu chỉnh camera và cảm biến, bảo đảm thiết bị chạy ổn định trong nhiều điều kiện ánh sáng.',
-    tags: ['PHẦN CỨNG', 'CAMERA', 'CẢM BIẾN'],
+    role: 'Thành viên · Editor',
+    description: 'Ghép cảnh quay, thêm hiệu ứng, điều chỉnh âm thanh, xuất video',
+    tags: [],
     photo: 'assets/member-03.jpg',
     fallback: 'assets/member-03.jpg'
   },
   {
     name: 'Lê Nguyễn Nam Minh', shortName: 'Nam Minh',
-    role: 'Giao diện · Ứng dụng cảnh báo',
-    description: 'Thiết kế giao diện hiển thị cảnh báo rõ ràng, dễ đọc ngay trong một cái nhìn.',
-    tags: ['GIAO DIỆN', 'TRẢI NGHIỆM', 'CẢNH BÁO'],
+    role: 'Thành viên · Đạo diễn',
+    description: 'Lên ý tưởng sản phẩm, viết kịch bản, chỉ đạo quay phim',
+    tags: [],
     photo: 'assets/member-04.jpg',
     fallback: 'assets/member-04.jpg'
   },
   {
     name: 'Nguyễn Việt Dũng', shortName: 'Việt Dũng',
-    role: 'Kiểm thử · Dữ liệu & báo cáo',
-    description: 'Xây dựng bộ dữ liệu thử nghiệm, đo độ chính xác và tổng hợp kết quả để nhóm cải tiến sản phẩm.',
-    tags: ['DỮ LIỆU', 'KIỂM THỬ', 'BÁO CÁO'],
+    role: 'Thành viên · Hậu cần',
+    description: 'Chuẩn bị đạo cụ quay phim, thiết bị ghi âm',
+    tags: [],
     photo: 'assets/member-05.jpg',
     fallback: 'assets/member-05.jpg'
   },
@@ -216,3 +216,102 @@ const noteModal = $('#noteModal');
 document.querySelectorAll('#openMessage, [data-open-message]').forEach((el) => el.addEventListener('click', () => noteModal.showModal()));
 $('#closeMessage').addEventListener('click', () => noteModal.close());
 noteModal.addEventListener('click', (event) => { if (event.target === noteModal) noteModal.close(); });
+
+// Trình phát video kiểu YouTube.
+(() => {
+  const player = document.getElementById('ytPlayer');
+  if (!player) return;
+  const $p = (id) => document.getElementById(id);
+  const video = $p('ytVideo'), seek = $p('ytSeek'), vol = $p('ytVol');
+  const cur = $p('ytCur'), dur = $p('ytDur'), menu = $p('ytMenu'), speedBtn = $p('ytSpeedBtn');
+  let idleTimer;
+
+  const fmt = (s) => {
+    if (!isFinite(s)) return '0:00';
+    return Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0');
+  };
+  const setFill = (input, ratio) => input.style.setProperty('--p', (ratio * 100) + '%');
+  const toggle = () => (video.paused ? video.play() : video.pause());
+
+  const wake = () => {
+    player.classList.remove('idle');
+    clearTimeout(idleTimer);
+    idleTimer = setTimeout(() => player.classList.add('idle'), 2500);
+  };
+
+  // Phát / tạm dừng
+  video.addEventListener('click', toggle);
+  $p('ytBig').addEventListener('click', toggle);
+  $p('ytPlay').addEventListener('click', toggle);
+  video.addEventListener('play', () => { player.classList.add('playing'); wake(); });
+  video.addEventListener('pause', () => { player.classList.remove('playing', 'idle'); });
+  video.addEventListener('ended', () => player.classList.remove('playing', 'idle'));
+
+  // Thanh tua và thời gian
+  video.addEventListener('loadedmetadata', () => { dur.textContent = fmt(video.duration); });
+  video.addEventListener('timeupdate', () => {
+    const ratio = video.duration ? video.currentTime / video.duration : 0;
+    seek.value = ratio * 1000;
+    setFill(seek, ratio);
+    cur.textContent = fmt(video.currentTime);
+  });
+  seek.addEventListener('input', () => {
+    if (!video.duration) return;
+    video.currentTime = (seek.value / 1000) * video.duration;
+    setFill(seek, seek.value / 1000);
+  });
+
+  // Âm lượng
+  const syncVolume = () => {
+    player.classList.toggle('muted', video.muted || video.volume === 0);
+    setFill(vol, video.muted ? 0 : video.volume);
+  };
+  vol.addEventListener('input', () => {
+    video.volume = Number(vol.value);
+    video.muted = video.volume === 0;
+    syncVolume();
+  });
+  $p('ytMute').addEventListener('click', () => {
+    video.muted = !video.muted;
+    if (!video.muted && video.volume === 0) { video.volume = 0.5; vol.value = 0.5; }
+    syncVolume();
+  });
+  syncVolume();
+
+  // Tốc độ phát
+  speedBtn.addEventListener('click', (e) => {
+    e.stopPropagation();
+    menu.hidden = !menu.hidden;
+    speedBtn.setAttribute('aria-expanded', String(!menu.hidden));
+  });
+  menu.querySelectorAll('button').forEach((item) => item.addEventListener('click', () => {
+    video.playbackRate = Number(item.dataset.rate);
+    speedBtn.textContent = item.dataset.rate + 'x';
+    menu.querySelectorAll('button').forEach((b) => b.classList.toggle('active', b === item));
+    menu.hidden = true;
+  }));
+  document.addEventListener('click', (e) => { if (!menu.contains(e.target) && e.target !== speedBtn) menu.hidden = true; });
+
+  // Toàn màn hình
+  const toggleFull = () => {
+    if (document.fullscreenElement) document.exitFullscreen();
+    else if (player.requestFullscreen) player.requestFullscreen();
+    else if (video.webkitEnterFullscreen) video.webkitEnterFullscreen(); // iPhone
+  };
+  $p('ytFull').addEventListener('click', toggleFull);
+  video.addEventListener('dblclick', toggleFull);
+
+  // Tự ẩn thanh điều khiển khi đang phát
+  ['mousemove', 'touchstart', 'keydown'].forEach((ev) => player.addEventListener(ev, wake, { passive: true }));
+
+  // Phím tắt khi đang chọn trình phát
+  player.addEventListener('keydown', (e) => {
+    e.stopPropagation(); // tránh chuyển thành viên bằng phím ← →
+    if (e.target.tagName === 'BUTTON' && (e.key === ' ' || e.key === 'Enter')) return;
+    if (e.key === ' ' || e.key === 'k') { e.preventDefault(); toggle(); }
+    if (e.key === 'f') toggleFull();
+    if (e.key === 'm') $p('ytMute').click();
+    if (e.key === 'ArrowRight' && e.target !== seek) video.currentTime += 5;
+    if (e.key === 'ArrowLeft' && e.target !== seek) video.currentTime -= 5;
+  });
+})();

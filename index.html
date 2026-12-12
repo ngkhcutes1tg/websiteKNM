@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="theme-color" content="#0c1a15" />
   <meta name="description" content="Green Guard Vision — hệ thống thị giác máy tính nhận diện rủi ro trên đường và cảnh báo sớm cho người lái xe. Đồ án của Nhóm 7." />
-  <title>Green Guard Vision — Cảnh báo an toàn giao thông bằng thị giác máy tính</title>
+  <title>Green Guard Vision</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
@@ -31,10 +31,10 @@
         <span></span><span></span><span></span>
       </button>
       <nav class="menu-panel" id="mainMenu" aria-label="Menu di động" hidden>
-        <a href="#trang-chu" data-close-menu>Sản phẩm</a>
+        <!-- <a href="#trang-chu" data-close-menu>Sản phẩm</a> -->
         <a href="#cach-hoat-dong" data-close-menu>Cách hoạt động</a>
         <a href="#thanh-vien" data-close-menu>Đội ngũ</a>
-        <button type="button" id="openMessage" data-close-menu>Lời nhắn từ Nhóm 7</button>
+        <button type="button" id="openMessage" data-close-menu>Lời nhắn</button>
       </nav>
     </header>
 
@@ -43,7 +43,7 @@
         <div class="hero-copy">
           <p class="hero-tag"><span class="live-dot" aria-hidden="true"></span>Đồ án môn học · Nhóm 7</p>
           <h1 id="introHeading">Nhìn thấy rủi ro trên đường trước khi nó thành tai nạn.</h1>
-          <p class="hero-lead">Green Guard Vision dùng camera và thị giác máy tính để nhận diện xe cộ, người đi bộ và vật cản, rồi cảnh báo người lái ngay khi khoảng cách trở nên nguy hiểm.</p>
+          <p class="hero-lead">Green Guard Vision dùng cảm biến và vi điều khiển để nhận diện màu của đèn giao thông, rồi cảnh báo người lái ngay khi đèn chuyển sang màu vàng, đỏ.</p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="#cach-hoat-dong">Xem cách hoạt động</a>
             <a class="btn btn-ghost" href="#thanh-vien">Gặp đội ngũ</a>
@@ -54,22 +54,22 @@
           </div>
           <dl class="hero-facts">
             <div><dt>5</dt><dd>thành viên</dd></div>
-            <div><dt>11</dt><dd>tuần phát triển</dd></div>
-            <div><dt>1</dt><dd>mục tiêu: đường an toàn hơn</dd></div>
+            <div><dt>10</dt><dd>tuần làm việc</dd></div>
+            <div><dt>1</dt><dd>mục tiêu: video giới thiệu sản phẩm, đề tài an toàn giao thông</dd></div>
           </dl>
         </div>
-        <video class="viewfinder-video" src="assets/greenGuardVision.mp4" poster="assets/greenGuardVision.png"
-        autoplay muted loop playsinline
-        aria-label="Video minh họa Green Guard Vision đang nhận diện rủi ro trên đường"></video>
+        
         <figure class="viewfinder" aria-label="Minh họa giao diện nhận diện của Green Guard Vision">
+          <video class="viewfinder-video" src="assets/greenGuardVision.mp4" poster="assets/greenGuardVision.png" autoplay muted loop playsinline aria-label="Video minh họa Green Guard Vision đang nhận diện rủi ro trên đường"></video>
+        </figure>
      </section>
 
       <section class="how" id="cach-hoat-dong" aria-labelledby="howHeading">
         <h2 id="howHeading">Từ hình ảnh đến cảnh báo trong ba bước</h2>
         <ol class="steps">
-          <li><span class="step-no" aria-hidden="true">1</span><h3>Thu hình</h3><p>Camera ghi lại khung cảnh phía trước phương tiện theo thời gian thực.</p></li>
-          <li><span class="step-no" aria-hidden="true">2</span><h3>Nhận diện</h3><p>Mô hình AI xác định xe máy, ô tô, người đi bộ và ước lượng khoảng cách tới từng đối tượng.</p></li>
-          <li><span class="step-no" aria-hidden="true">3</span><h3>Cảnh báo</h3><p>Khi có nguy cơ va chạm, hệ thống hiển thị và phát cảnh báo để người lái kịp xử lý.</p></li>
+            <li><span class="step-no" aria-hidden="true">1</span><h3>Nhận diện</h3><p>Cảm biến xác định màu của đèn, tốc độ của người lái</p></li>
+          <li><span class="step-no" aria-hidden="true">2</span><h3>Tính toán</h3><p>Vi điều khiển xác định có nên dừng hay không, và tốc độ hiện tại thì cần dừng ở bao xa</p></li>
+          <li><span class="step-no" aria-hidden="true">3</span><h3>Cảnh báo</h3><p>Khi có nguy cơ vượt đèn đỏ, hệ thống HUD phát hình ảnh ảo cảnh báo, buzzer phát tiếng bíp</p></li>
         </ol>
       </section>
 
@@ -105,9 +105,71 @@
         </div>
       </section>
 
-      <section class="document" style>
-        <h1>Khu vực biên bản</h1>
-        <a href="bienBanThanhLapNhom.pdf" style="text-decoration: none; color: #d35400">Biên bản thành lập nhóm 7</a>
+      <section class="document">
+        <h1>Biên bản của nhóm</h1>
+        <a href="assets/bienBanThanhLapNhom.pdf" target="_blank" style="text-decoration: none; color: #d35400">Biên bản thành lập nhóm 7</a>
+      </section>
+
+      <section class="product">
+        <h1>Sản phẩm thực hành của nhóm</h1>
+        <div class="productImg">
+          <figure>
+            <img src="assets/xayCau.jpg" alt="Bài thực hành xây cầu">
+            <figcaption>Bài thực hành xây cầu</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/thaTrung.jpg" alt="Bài thực hành thả trứng">
+            <figcaption>Bài thực hành thả trứng</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="yt-section" id="video-do-an" aria-labelledby="ytHeading">
+        <h2 id="ytHeading">Video giới thiệu sản phẩm</h2>
+        <div class="yt-player" id="ytPlayer" tabindex="0">
+          <video id="ytVideo" src="assets/videoDoAn.mp4" poster="assets/videoDoAn.jpg" preload="metadata" playsinline></video>
+
+          <a class="yt-logo" href="https://www.youtube.com/watch?v=EK9U673Ik3o" target="_blank" rel="noopener" aria-label="Xem video gốc trên YouTube">
+            <svg viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="6" fill="#f00"/><path d="M11 5.5v9l8-4.5z" fill="#fff"/></svg><span>YouTube</span>
+          </a>
+
+          <button class="yt-bigplay" id="ytBig" type="button" aria-label="Phát video">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+          </button>
+
+          <div class="yt-controls">
+            <input class="yt-range yt-seek" id="ytSeek" type="range" min="0" max="1000" value="0" aria-label="Tua video" />
+            <div class="yt-row">
+              <button class="yt-btn" id="ytPlay" type="button" aria-label="Phát / Tạm dừng">
+                <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+                <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>
+              </button>
+              <div class="yt-volume">
+                <button class="yt-btn" id="ytMute" type="button" aria-label="Bật / Tắt tiếng">
+                  <svg class="i-vol" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10v4h4l5 4V6L7 10H3zm13.5 2a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4z"/></svg>
+                  <svg class="i-muted" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10v4h4l5 4V6L7 10H3zm13 .6L17.4 9 19 10.6 20.6 9 22 10.4 20.4 12 22 13.6 20.6 15 19 13.4 17.4 15 16 13.6 17.6 12z"/></svg>
+                </button>
+                <input class="yt-range yt-vol" id="ytVol" type="range" min="0" max="1" step="0.05" value="1" aria-label="Âm lượng" />
+              </div>
+              <span class="yt-time"><span id="ytCur">0:00</span> / <span id="ytDur">0:00</span></span>
+              <span class="yt-spacer"></span>
+              <div class="yt-speed">
+                <button class="yt-btn yt-speed-btn" id="ytSpeedBtn" type="button" aria-label="Tốc độ phát" aria-expanded="false">1x</button>
+                <div class="yt-menu" id="ytMenu" hidden>
+                  <button type="button" data-rate="0.5">0.5x</button>
+                  <button type="button" data-rate="0.75">0.75x</button>
+                  <button type="button" data-rate="1" class="active">Bình thường</button>
+                  <button type="button" data-rate="1.25">1.25x</button>
+                  <button type="button" data-rate="1.5">1.5x</button>
+                  <button type="button" data-rate="2">2x</button>
+                </div>
+              </div>
+              <button class="yt-btn" id="ytFull" type="button" aria-label="Toàn màn hình">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h5v2H7v3H5V5zm9 0h5v5h-2V7h-3V5zM5 14h2v3h3v2H5v-5zm12 0h2v5h-5v-2h3v-3z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
       </section>
     </main>
 
@@ -117,7 +179,7 @@
   <dialog class="note-modal" id="noteModal" aria-labelledby="noteTitle">
     <button class="modal-close" id="closeMessage" aria-label="Đóng lời nhắn">×</button>
     <h2 id="noteTitle">Lời nhắn từ Nhóm 7</h2>
-    <p>Green Guard Vision là kết quả của mười một tuần cả nhóm cùng thiết kế, thử nghiệm và hoàn thiện, với mục tiêu truyền tải thông điệp về an toàn giao thông. Cảm ơn thầy cô và mọi người đã đồng hành cùng chúng mình.</p>
+    <p>Green Guard Vision là kết quả của mười tuần cả nhóm cùng thiết kế, quay phim và hoàn thiện, với mục tiêu truyền tải thông điệp về an toàn giao thông. Cảm ơn thầy cô và mọi người đã đồng hành cùng chúng mình.</p>
     <p class="modal-signature">Nhóm 7</p>
   </dialog>
 </body>
