@@ -12,10 +12,14 @@
       photo: 'assets/member-01.jpg',
       fallback: 'assets/member-01.jpg',
       details: [
-        { label: 'Mã số sinh viên', value: '' },
-        { label: 'Lớp', value: '' },
-        { label: 'Nhiệm vụ', value: 'Điều phối tiến độ và kết nối các mảng việc của nhóm' },
-        { label: 'Thông tin thêm', value: '' }
+        { label: 'Mã số sinh viên', value: '26127170' },
+        { label: 'Lớp', value: '26C10' },
+        { label: 'Email', value: 'kghuy2612@clc.fitus.edu.vn' },
+        { label: 'Nhiệm vụ', value: `-  Tham gia cảnh quay.
+          - Làm website.
+          - Tổng hợp báo cáo.
+          - Phân chia công việc và điều phối nhóm.
+          - Kiểm tra sản phẩm lần cuối.` },
       ]
     },
     {
@@ -26,10 +30,11 @@
       photo: 'assets/member-02.jpg',
       fallback: 'assets/member-02.jpg',
       details: [
-        { label: 'Mã số sinh viên', value: '' },
-        { label: 'Lớp', value: '' },
-        { label: 'Nhiệm vụ', value: 'Chọn cảnh quay, chuẩn bị máy quay, điều phối thời gian' },
-        { label: 'Thông tin thêm', value: '' }
+        { label: 'Mã số sinh viên', value: '26127119' },
+        { label: 'Lớp', value: '26C10' },
+        { label: 'Email', value: 'tien13112008@gmail.com' },
+        { label: 'Nhiệm vụ', value: `-  Ghi âm và tham gia cảnh quay.
+          - Tổng hợp báo cáo.` },
       ]
     },
     {
@@ -40,24 +45,37 @@
       photo: 'assets/member-03.jpg',
       fallback: 'assets/member-03.jpg',
       details: [
-        { label: 'Mã số sinh viên', value: '' },
-        { label: 'Lớp', value: '' },
-        { label: 'Nhiệm vụ', value: 'Ghép cảnh quay, thêm hiệu ứng, điều chỉnh âm thanh, xuất video' },
-        { label: 'Thông tin thêm', value: '' }
+        { label: 'Mã số sinh viên', value: '26127456' },
+        { label: 'Lớp', value: '26C10' },
+        { label: 'Email', value: 'tien13112008@gmail.com' },
+        { label: 'Nhiệm vụ', value: `-  Ghi âm và tham gia cảnh quay.
+          - Điều chỉnh âm thanh.
+          - Tạo ảnh và giọng nói AI.
+          - Tổng hợp báo cáo.` },
       ]
     },
     {
       name: 'Lê Nguyễn Nam Minh', shortName: 'Nam Minh',
-      role: 'Thành viên · Đạo diễn',
-      description: 'Lên ý tưởng sản phẩm, viết kịch bản, chỉ đạo quay phim',
+      role: 'Thành viên · Đạo diễn & biên tập',
+      description: 'Lên ý tưởng sản phẩm, viết kịch bản, chỉ đạo quay phim, edit video & website',
       tags: [],
       photo: 'assets/member-04.jpg',
       fallback: 'assets/member-04.jpg',
       details: [
-        { label: 'Mã số sinh viên', value: '' },
-        { label: 'Lớp', value: '' },
-        { label: 'Nhiệm vụ', value: 'Lên ý tưởng sản phẩm, viết kịch bản, chỉ đạo quay phim' },
-        { label: 'Thông tin thêm', value: '' }
+        { label: 'Mã số sinh viên', value: '26127286' },
+        { label: 'Lớp', value: '26C10' },
+        { label: 'Email', value: 'lnminh218@gmail.com' },
+        {
+          label: 'Nhiệm vụ',
+          value: `- Lên ý tưởng sản phẩm, viết kịch bản và chỉ đạo quay phim.
+  - Ghép các source video và âm thanh.
+  - Tạo video và hình ảnh AI.
+  - Tham gia quay phim.
+  - Làm hiệu ứng chuyển cảnh, hiệu ứng AI, nhạc nền.
+  - Có tham gia viết 3 phần trong báo cáo: Đặt vấn đề, kịch bản chi tiết và kế hoạch thực hiện.
+  - Làm thiết kế và kiểm tra nội dung trên website.
+  - Kiểm tra kết quả cuối cùng của tất cả nội dung.`
+        },
       ]
     },
     {
@@ -68,10 +86,12 @@
       photo: 'assets/member-05.jpg',
       fallback: 'assets/member-05.jpg',
       details: [
-        { label: 'Mã số sinh viên', value: '' },
-        { label: 'Lớp', value: '' },
-        { label: 'Nhiệm vụ', value: 'Chuẩn bị đạo cụ quay phim, thiết bị ghi âm' },
-        { label: 'Thông tin thêm', value: '' }
+        { label: 'Mã số sinh viên', value: '26127095' },
+        { label: 'Lớp', value: '26C10' },
+        { label: 'Email', value: 'dungnguyenviet1506@gmail.com' },
+        { label: 'Nhiệm vụ', value: `- Tham gia cảnh quay.
+         - Tham gia viết báo cáo.
+         - Hỗ trợ đạo cụ quay và sản phẩm.` },
       ]
     },
   
