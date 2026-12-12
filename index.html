@@ -14,6 +14,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+
 </head>
 <body>
   <div class="site-shell" id="trang-chu">
@@ -33,6 +34,7 @@
         <span></span><span></span><span></span>
       </button>
       <nav class="menu-panel" id="mainMenu" aria-label="Menu di động" hidden>
+        <!-- <a href="#trang-chu" data-close-menu>Sản phẩm</a> -->
         <a href="#cach-hoat-dong" data-close-menu>Cách hoạt động</a>
         <a href="#thanh-vien" data-close-menu>Đội ngũ</a>
         <button type="button" id="openMessage" data-close-menu>Lời nhắn</button>
@@ -40,7 +42,32 @@
     </header>
 
     <main>
-      <section class="hero" aria-labelledby="introHeading">
+      <!-- <section class="hero" aria-labelledby="introHeading">
+        <div class="hero-copy">
+          <p class="hero-tag"><span class="live-dot" aria-hidden="true"></span>Đồ án môn học · Nhóm 7</p>
+          <h1 id="introHeading">Nhìn thấy rủi ro trên đường trước khi nó thành tai nạn.</h1>
+          <p class="hero-lead">Green Guard Vision dùng cảm biến và vi điều khiển để nhận diện màu của đèn giao thông, rồi cảnh báo người lái ngay khi đèn chuyển sang màu vàng, đỏ.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#cach-hoat-dong">Xem cách hoạt động</a>
+            <a class="btn btn-ghost" href="#thanh-vien">Gặp đội ngũ</a>
+            <button id="heartButton" class="heart-button" aria-label="Ủng hộ dự án Green Guard Vision" aria-pressed="false" title="Ủng hộ dự án">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20.6 8.8c0 4.4-8.6 10.5-8.6 10.5S3.4 13.2 3.4 8.8a4.6 4.6 0 0 1 8.6-2.2 4.6 4.6 0 0 1 8.6 2.2Z"/></svg>
+              <span id="heartMessage" class="heart-message" aria-live="polite">Cảm ơn bạn đã ủng hộ</span>
+            </button>
+          </div>
+          <dl class="hero-facts">
+            <div><dt>5</dt><dd>thành viên</dd></div>
+            <div><dt>10</dt><dd>tuần làm việc</dd></div>
+            <div><dt>1</dt><dd>mục tiêu: video giới thiệu sản phẩm, đề tài an toàn giao thông</dd></div>
+          </dl>
+        </div>
+        
+        <figure class="viewfinder" aria-label="Minh họa giao diện nhận diện của Green Guard Vision">
+          <video class="viewfinder-video" src="assets/greenGuardVision.mp4" poster="assets/greenGuardVision.png" autoplay muted loop playsinline aria-label="Video minh họa Green Guard Vision đang nhận diện rủi ro trên đường"></video>
+        </figure>
+     </section> -->
+
+     <section class="hero" aria-labelledby="introHeading">
         <div class="hero-copy">
           <p class="hero-tag"><span class="live-dot" aria-hidden="true"></span>Đồ án môn kĩ năng mềm  · Nhóm 7</p>
           <h1 id="introHeading">Nhìn thấy rủi ro trên đường trước khi nó thành tai nạn.</h1>
@@ -62,8 +89,8 @@
         <video class="viewfinder-video" src="assets/greenGuardVision.mp4" poster="assets/greenGuardVision.png"
         autoplay muted loop playsinline
         aria-label="Video minh họa Green Guard Vision đang nhận diện rủi ro trên đường"></video>
-        <figure class="viewfinder" aria-label="Minh họa giao diện nhận diện của Green Guard Vision"></figure>
-      </section>
+        <figure class="viewfinder" aria-label="Minh họa giao diện nhận diện của Green Guard Vision">
+     </section>
 
       <section class="how" id="cach-hoat-dong" aria-labelledby="howHeading">
         <h2 id="howHeading">Từ hình ảnh đến cảnh báo trong ba bước</h2>
@@ -73,6 +100,15 @@
           <li><span class="step-no" aria-hidden="true">3</span><h3>Cảnh báo</h3><p>Hệ thống truyền tín hiệu đến bộ phận cảnh báo trên mũ. Cảnh báo được thực hiện thông qua kính và loa được tích hợp trong mũ bảo hiểm.</p></li>
         </ol>
       </section>
+
+      <!-- <section class="how" id="cach-hoat-dong" aria-labelledby="howHeading">
+        <h2 id="howHeading">Từ hình ảnh đến cảnh báo trong ba bước</h2>
+        <ol class="steps">
+            <li><span class="step-no" aria-hidden="true">1</span><h3>Nhận diện</h3><p>Cảm biến xác định màu của đèn, tốc độ của người lái</p></li>
+          <li><span class="step-no" aria-hidden="true">2</span><h3>Tính toán</h3><p>Vi điều khiển xác định có nên dừng hay không, và tốc độ hiện tại thì cần dừng ở bao xa</p></li>
+          <li><span class="step-no" aria-hidden="true">3</span><h3>Cảnh báo</h3><p>Khi có nguy cơ vượt đèn đỏ, hệ thống HUD phát hình ảnh ảo cảnh báo, buzzer phát tiếng bíp</p></li>
+        </ol>
+      </section> -->
 
       <section class="member-stage" id="thanh-vien" aria-labelledby="memberName">
         <div class="member-photo-wrap" id="photoWrap">
@@ -92,7 +128,7 @@
             <button class="arrow-button" id="nextMember" aria-label="Thành viên tiếp theo" title="Thành viên tiếp theo (→)">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m10 6 6 6-6 6" /></svg>
             </button>
-            <button type="button" class="detail-button" id="memberDetailBtn">Thông tin chi tiết</button>
+            <button type="button" class="detail-button" id="memberDetailBtn">thông tin chi tiết</button>
             <span class="index-indicator"><span id="indexCurrent">01</span><span class="index-separator"> / </span>05</span>
           </div>
         </div>

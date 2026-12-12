@@ -1,200 +1,236 @@
-<!DOCTYPE html>
-<html lang="vi">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="theme-color" content="#0c1a15" />
-  <meta name="description" content="Green Guard Vision — hệ thống thị giác máy tính nhận diện rủi ro trên đường và cảnh báo sớm cho người lái xe. Đồ án của Nhóm 7." />
-  <title>Green Guard Vision</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css" />
-  <script defer src="script.js"></script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
-</head>
-<body>
-  <div class="site-shell" id="trang-chu">
-    <header class="site-header">
-      <a class="brand" href="#trang-chu" aria-label="Green Guard Vision — Về đầu trang">
-        <img class="brand-logo" src="assets/logo.jpg" alt="Logo cua nhom 7">
-      </a>
-      <nav class="site-nav" aria-label="Điều hướng chính">
-        <a href="#cach-hoat-dong">Cách hoạt động</a>
-        <a href="#thanh-vien">Đội ngũ</a>
-        <a href="#tai-lieu">Biên bản nhóm</a>
-        <a href="#san-pham">Sản phẩm thực hành</a>
-        <a href="#video-do-an">Video đồ án nhóm</a>
-        <button type="button" class="nav-link-button" data-open-message>Lời nhắn</button>
-      </nav>
-      <button id="menuButton" class="menu-button" aria-label="Mở menu" aria-expanded="false" aria-controls="mainMenu">
-        <span></span><span></span><span></span>
-      </button>
-      <nav class="menu-panel" id="mainMenu" aria-label="Menu di động" hidden>
-        <a href="#cach-hoat-dong" data-close-menu>Cách hoạt động</a>
-        <a href="#thanh-vien" data-close-menu>Đội ngũ</a>
-        <button type="button" id="openMessage" data-close-menu>Lời nhắn</button>
-      </nav>
-    </header>
-
-    <main>
-      <section class="hero" aria-labelledby="introHeading">
-        <div class="hero-copy">
-          <p class="hero-tag"><span class="live-dot" aria-hidden="true"></span>Đồ án môn kĩ năng mềm  · Nhóm 7</p>
-          <h1 id="introHeading">Nhìn thấy rủi ro trên đường trước khi nó thành tai nạn.</h1>
-          <p class="hero-lead">Green Guard Vision dùng camera và thị giác máy tính để nhận diện đèn giao thông rồi cảnh báo người lái ngay khi khoảng cách trở nên nguy hiểm.</p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="#cach-hoat-dong">Xem cách hoạt động</a>
-            <a class="btn btn-ghost" href="#thanh-vien">Gặp đội ngũ</a>
-            <button id="heartButton" class="heart-button" aria-label="Ủng hộ dự án Green Guard Vision" aria-pressed="false" title="Ủng hộ dự án">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20.6 8.8c0 4.4-8.6 10.5-8.6 10.5S3.4 13.2 3.4 8.8a4.6 4.6 0 0 1 8.6-2.2 4.6 4.6 0 0 1 8.6 2.2Z"/></svg>
-              <span id="heartMessage" class="heart-message" aria-live="polite">Cảm ơn bạn đã ủng hộ</span>
-            </button>
-          </div>
-          <dl class="hero-facts">
-            <div><dt>5</dt><dd>thành viên</dd></div>
-            <div><dt>11</dt><dd>tuần phát triển</dd></div>
-            <div><dt>1</dt><dd>mục tiêu: đường an toàn hơn</dd></div>
-          </dl>
-        </div>
-        <video class="viewfinder-video" src="assets/greenGuardVision.mp4" poster="assets/greenGuardVision.png"
-        autoplay muted loop playsinline
-        aria-label="Video minh họa Green Guard Vision đang nhận diện rủi ro trên đường"></video>
-        <figure class="viewfinder" aria-label="Minh họa giao diện nhận diện của Green Guard Vision"></figure>
-      </section>
-
-      <section class="how" id="cach-hoat-dong" aria-labelledby="howHeading">
-        <h2 id="howHeading">Từ hình ảnh đến cảnh báo trong ba bước</h2>
-        <ol class="steps">
-          <li><span class="step-no" aria-hidden="true">1</span><h3>Thu hình</h3><p>Camera ghi lại khung cảnh phía trước phương tiện theo thời gian thực.</p></li>
-          <li><span class="step-no" aria-hidden="true">2</span><h3>Nhận diện</h3><p>Hệ thống AI phân tích hình ảnh từ camera và xác định vị trí và màu sắc của đèn giao thông và phân biệt 3 trạng thái: xanh, vàng, đỏ.</p></li>
-          <li><span class="step-no" aria-hidden="true">3</span><h3>Cảnh báo</h3><p>Hệ thống truyền tín hiệu đến bộ phận cảnh báo trên mũ. Cảnh báo được thực hiện thông qua kính và loa được tích hợp trong mũ bảo hiểm.</p></li>
-        </ol>
-      </section>
-
-      <section class="member-stage" id="thanh-vien" aria-labelledby="memberName">
-        <div class="member-photo-wrap" id="photoWrap">
-          <img class="member-photo" id="memberPhoto" src="assets/member-01.jpg" alt="Ảnh thành viên nhóm" />
-        </div>
-        <div class="photo-tint" aria-hidden="true"></div>
-        <div class="member-content" id="memberContent" aria-live="polite" aria-atomic="true">
-          <p class="section-kicker">Đội ngũ phát triển</p>
-          <h2 class="member-name" id="memberName">Kiều Gia Huy</h2>
-          <p class="member-role" id="memberRole">Nhóm trưởng</p>
-          <p class="member-description" id="memberDescription"></p>
-          <div class="tags" id="memberTags" aria-label="Lĩnh vực phụ trách"></div>
-          <div class="member-actions">
-            <button class="arrow-button" id="previousMember" aria-label="Thành viên trước" title="Thành viên trước (←)">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6" /></svg>
-            </button>
-            <button class="arrow-button" id="nextMember" aria-label="Thành viên tiếp theo" title="Thành viên tiếp theo (→)">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m10 6 6 6-6 6" /></svg>
-            </button>
-            <button type="button" class="detail-button" id="memberDetailBtn">Thông tin chi tiết</button>
-            <span class="index-indicator"><span id="indexCurrent">01</span><span class="index-separator"> / </span>05</span>
-          </div>
-        </div>
-      </section>
-
-      <section class="members-strip" aria-label="Danh sách thành viên Nhóm 7">
-        <p class="strip-heading">Chọn thành viên</p>
-        <div class="strip-track-shell">
-          <button class="strip-scroll" id="scrollLeft" aria-label="Cuộn danh sách sang trái">‹</button>
-          <div class="members-track" id="membersTrack" role="group" aria-label="Chọn thành viên"></div>
-          <button class="strip-scroll" id="scrollRight" aria-label="Cuộn danh sách sang phải">›</button>
-        </div>
-      </section>
-
-      <section class="document" id="tai-lieu">
-        <h1>Biên bản của nhóm</h1>
-        <a href="assets/bienBanThanhLapNhom.pdf" target="_blank" style="text-decoration: none; color: #d35400">Biên bản thành lập nhóm 7</a>
-      </section>
-
-      <section class="product" id="san-pham">
-        <h1>Sản phẩm thực hành của nhóm</h1>
-        <div class="productImg">
-          <figure>
-            <img src="assets/xayCau.jpg" alt="Bài thực hành xây cầu">
-            <figcaption>Bài thực hành xây cầu</figcaption>
-          </figure>
-          <figure>
-            <img src="assets/thaTrung.jpg" alt="Bài thực hành thả trứng">
-            <figcaption>Bài thực hành thả trứng</figcaption>
-          </figure>
-        </div>
-      </section>
-
-      <section class="yt-section" id="video-do-an" aria-labelledby="ytHeading">
-        <h2 id="ytHeading">Video giới thiệu sản phẩm</h2>
-        <div class="yt-player" id="ytPlayer" tabindex="0">
-          <video id="ytVideo" src="assets/videoDoAn.mp4" poster="assets/videoDoAn.jpg" preload="metadata" playsinline></video>
-
-          <a class="yt-logo" href="https://www.youtube.com/watch?v=EK9U673Ik3o" target="_blank" rel="noopener" aria-label="Xem video gốc trên YouTube">
-            <svg viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="6" fill="#f00"/><path d="M11 5.5v9l8-4.5z" fill="#fff"/></svg><span>YouTube</span>
-          </a>
-
-          <button class="yt-bigplay" id="ytBig" type="button" aria-label="Phát video">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
-          </button>
-
-          <div class="yt-controls">
-            <input class="yt-range yt-seek" id="ytSeek" type="range" min="0" max="1000" value="0" aria-label="Tua video" />
-            <div class="yt-row">
-              <button class="yt-btn" id="ytPlay" type="button" aria-label="Phát / Tạm dừng">
-                <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
-                <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>
-              </button>
-              <div class="yt-volume">
-                <button class="yt-btn" id="ytMute" type="button" aria-label="Bật / Tắt tiếng">
-                  <svg class="i-vol" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10v4h4l5 4V6L7 10H3zm13.5 2a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4z"/></svg>
-                  <svg class="i-muted" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10v4h4l5 4V6L7 10H3zm13 .6L17.4 9 19 10.6 20.6 9 22 10.4 20.4 12 22 13.6 20.6 15 19 13.4 17.4 15 16 13.6 17.6 12z"/></svg>
-                </button>
-                <input class="yt-range yt-vol" id="ytVol" type="range" min="0" max="1" step="0.05" value="1" aria-label="Âm lượng" />
-              </div>
-              <span class="yt-time"><span id="ytCur">0:00</span> / <span id="ytDur">0:00</span></span>
-              <span class="yt-spacer"></span>
-              <div class="yt-speed">
-                <button class="yt-btn yt-speed-btn" id="ytSpeedBtn" type="button" aria-label="Tốc độ phát" aria-expanded="false">1x</button>
-                <div class="yt-menu" id="ytMenu" hidden>
-                  <button type="button" data-rate="0.5">0.5x</button>
-                  <button type="button" data-rate="0.75">0.75x</button>
-                  <button type="button" data-rate="1" class="active">Bình thường</button>
-                  <button type="button" data-rate="1.25">1.25x</button>
-                  <button type="button" data-rate="1.5">1.5x</button>
-                  <button type="button" data-rate="2">2x</button>
-                </div>
-              </div>
-              <button class="yt-btn" id="ytFull" type="button" aria-label="Toàn màn hình">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h5v2H7v3H5V5zm9 0h5v5h-2V7h-3V5zM5 14h2v3h3v2H5v-5zm12 0h2v5h-5v-2h3v-3z"/></svg>
-              </button>
-            </div>
-          </div>
-        </div>
-      </section>
-    </main>
-
-    <footer class="site-footer"><span>© Green Guard Vision · Đồ án của Nhóm 7</span><button type="button" class="nav-link-button" data-open-message>Lời nhắn từ nhóm</button></footer>
-  </div>
-
-  <dialog class="note-modal" id="noteModal" aria-labelledby="noteTitle">
-    <button class="modal-close" id="closeMessage" aria-label="Đóng lời nhắn">×</button>
-    <h2 id="noteTitle">Lời nhắn từ Nhóm 7</h2>
-    <p>Green Guard Vision là kết quả của mười tuần cả nhóm cùng thiết kế, quay phim và hoàn thiện, với mục tiêu truyền tải thông điệp về an toàn giao thông. Cảm ơn thầy cô và mọi người đã đồng hành cùng chúng mình.</p>
-    <p class="modal-signature">Nhóm 7</p>
-  </dialog>
-
-  <dialog class="member-modal" id="memberModal" aria-labelledby="modalMemberName">
-    <button class="modal-close" id="closeMemberModal" aria-label="Đóng thông tin thành viên">×</button>
-    <div class="member-modal-header">
-      <img class="member-modal-avatar" id="modalMemberPhoto" src="" alt="Ảnh thành viên" />
-      <div>
-        <h2 id="modalMemberName">Tên thành viên</h2>
-        <p class="member-modal-role" id="modalMemberRole">Vai trò</p>
-      </div>
-    </div>
-    <ul class="member-modal-list" id="modalMemberInfo"></ul>
-  </dialog>
-</body>
-</html>
+/* ===============================================================
+   GREEN GUARD VISION — giao diện giới thiệu sản phẩm công nghệ
+   Chỉnh màu/font tại :root
+   =============================================================== */
+   :root {
+    --bg: #fefefe;
+    --surface: #ffffff;
+    --ink: #0c1a15;
+    --ink-soft: #46574f;
+    --deep: #0c1a15;
+    --deep-2: #14302a;
+    --green: #0f8a55;
+    --signal: #3be08f;
+    --warn: #ffb020;
+    --line: #d3ded8;
+    --display: 'Space Grotesk', 'DM Sans', Arial, sans-serif;
+    /* --body: 'DM Sans', Arial, sans-serif; */
+    --body: "Merriweather", serif;
+    --gutter: clamp(20px, 5vw, 80px);
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 76px; }
+  body { margin: 0; font-family: var(--body); color: var(--ink); background: var(--bg); line-height: 1.6; overflow-x: hidden; }
+  button { font: inherit; }
+  button, a { -webkit-tap-highlight-color: transparent; }
+  :focus-visible { outline: 3px solid var(--warn); outline-offset: 3px; }
+  h1, h2, h3 { font-family: var(--display); margin: 0; line-height: 1.12; letter-spacing: -.02em; }
+  .site-shell { width: 100%; }
+  
+  /* Header */
+  .site-header { position: sticky; top: 0; z-index: 30; height: 68px; display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 0 var(--gutter); background: #fff; backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); }
+  .brand { display: inline-flex; align-items: center; gap: 10px; color: var(--ink); text-decoration: none; font-family: var(--display); font-weight: 700; font-size: 18px; }
+  .brand-logo { height: 69px; object-fit: contain; border-radius: 10px;}
+  .site-nav { display: flex; align-items: center; gap: 28px; margin-left: auto; }
+  .site-nav a, .nav-link-button { color: var(--ink-soft); text-decoration: none; font-size: 15px; font-weight: 500; background: none; border: 0; padding: 0; cursor: pointer; }
+  .site-nav a:hover, .nav-link-button:hover { color: var(--green); }
+  .menu-button { display: none; width: 42px; height: 42px; padding: 12px 9px; flex-direction: column; justify-content: center; gap: 5px; border: 0; background: transparent; cursor: pointer; }
+  .menu-button span { display: block; width: 24px; height: 2px; background: var(--ink); transition: transform .25s, opacity .25s; }
+  .menu-button.active span:first-child { transform: translateY(7px) rotate(45deg); }
+  .menu-button.active span:nth-child(2) { opacity: 0; }
+  .menu-button.active span:last-child { transform: translateY(-7px) rotate(-45deg); }
+  .menu-panel { position: absolute; top: 68px; left: 0; right: 0; padding: 8px var(--gutter) 16px; background: var(--deep); }
+  .menu-panel[hidden] { display: none; }
+  .menu-panel a, .menu-panel button { display: block; width: 100%; padding: 15px 0; background: none; border: 0; border-bottom: 1px solid rgba(255,255,255,.14); color: #fff; font-size: 17px; text-align: left; text-decoration: none; cursor: pointer; }
+  
+  /* Hero */
+  .hero { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1.05fr); gap: clamp(28px,5vw,72px); align-items: center; padding: clamp(40px,7vw,96px) var(--gutter); max-width: 1320px; margin: 0 auto; }
+  .hero-tag { display: inline-flex; align-items: center; gap: 9px; margin: 0 0 20px; padding: 6px 14px; border: 1px solid var(--line); border-radius: 99px; background: var(--surface); font-size: 14px; font-weight: 500; color: var(--ink-soft); }
+  .live-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--green); box-shadow: 0 0 0 4px rgba(15,138,85,.18); animation: pulse 2s ease-in-out infinite; }
+  @keyframes pulse { 50% { box-shadow: 0 0 0 8px rgba(15,138,85,0); } }
+  .hero h1 { font-size: clamp(36px,4.8vw,64px); font-weight: 700; max-width: 14ch; }
+  .hero-lead { font-size: clamp(16px,1.4vw,19px); color: var(--ink-soft); max-width: 52ch; margin: 22px 0 30px; }
+  .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; position: relative; }
+  .btn { display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border-radius: 8px; font-weight: 600; font-size: 16px; text-decoration: none; transition: background .2s, border-color .2s; }
+  .btn-primary { background: var(--deep); color: #fff; }
+  .btn-primary:hover { background: var(--green); }
+  .btn-ghost { border: 1.5px solid var(--ink); color: var(--ink); }
+  .btn-ghost:hover { border-color: var(--green); color: var(--green); }
+  .heart-button { position: relative; width: 48px; height: 48px; display: grid; place-items: center; border: 1.5px solid var(--line); border-radius: 8px; background: var(--surface); color: var(--ink-soft); cursor: pointer; transition: color .35s ease-in-out, border-color .35s ease-in-out;}
+  .heart-button svg { width: 22px; height: 22px; transition: transform .2s; }
+  .heart-button:hover svg { transform: scale(1.15); }
+  .heart-button.liked { color: #d6455d; border-color: #d6455d; }
+  .heart-button.liked svg { fill: #d6455d; }
+  .heart-message { position: absolute; top: 54px; left: 0; width: max-content; font-size: 14px; color: var(--green); opacity: 0; transition: opacity .35s ease-in-out, transform .35s ease-in-out; pointer-events: none; }
+  .heart-button.liked .heart-message { opacity: 1; }
+  .hero-facts { display: flex; flex-wrap: wrap; gap: 14px 40px; margin: 44px 0 0; padding-top: 24px; border-top: 1px solid var(--line); }
+  .hero-facts div { display: flex; align-items: baseline; gap: 10px; }
+  .hero-facts dt { font-family: var(--display); font-size: 30px; font-weight: 700; color: var(--green); }
+  .hero-facts dd { margin: 0; font-size: 14px; color: var(--ink-soft); max-width: 16ch; line-height: 1.35; }
+  
+  /* Viewfinder: khung camera minh họa */
+  .viewfinder { position: relative; margin: 0; border-radius: 14px; overflow: hidden; background: var(--deep); box-shadow: 0 24px 60px rgba(12,26,21,.25); }
+  .viewfinder svg { display: block; width: 100%; height: auto; }
+  .viewfinder-video { display: block; width: 100%; aspect-ratio: 7 / 5; object-fit: cover; }
+  @keyframes scan { from { transform: translateY(0); } to { transform: translateY(400px); } }
+  .alert-card { position: absolute; left: 16px; right: 16px; bottom: 16px; display: flex; gap: 12px; align-items: center; max-width: 400px; padding: 12px 16px; border-radius: 10px; background: rgba(12,26,21,.9); border: 1px solid rgba(255,176,32,.6); color: #fff; font-size: 14px; line-height: 1.4; backdrop-filter: blur(8px); }
+  .alert-card strong { color: var(--warn); }
+  .alert-icon { flex: none; width: 30px; height: 30px; display: grid; place-items: center; border-radius: 50%; background: var(--warn); color: var(--deep); font-weight: 800; }
+  
+  /* Cách hoạt động */
+  .how { padding: clamp(44px,7vw,88px) var(--gutter); max-width: 1320px; margin: 0 auto; }
+  .how h2 { font-size: clamp(28px,3.4vw,44px); max-width: 20ch; }
+  .steps { list-style: none; margin: 40px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3,1fr); gap: 0; border-top: 1px solid var(--ink); }
+  .steps li { padding: 28px 28px 8px 0; position: relative; }
+  .steps li + li { padding-left: 28px; border-left: 1px solid var(--line); }
+  .step-no { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; background: var(--green); color: #fff; font-family: var(--display); font-weight: 700; margin-bottom: 18px; }
+  .steps h3 { font-size: 22px; margin-bottom: 8px; }
+  .steps p { margin: 0; color: var(--ink-soft); max-width: 36ch; }
+  
+  /* Đội ngũ */
+  .member-stage { position: relative; overflow: hidden; display: flex; align-items: center; min-height: 460px; margin: 0 var(--gutter); max-width: 1240px; border-radius: 16px; background: var(--deep); }
+  @media (min-width: 1400px) { .member-stage { margin-inline: auto; } }
+  .member-photo-wrap { position: absolute; inset: 0 0 0 42%; overflow: hidden; }
+  .member-photo { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center 30%; filter: saturate(.85); }
+  .member-photo-wrap.fade-in .member-photo { animation: pictureEnter .6s cubic-bezier(.2,.7,.2,1) both; }
+  @keyframes pictureEnter { from { opacity: .4; transform: scale(1.05); } to { opacity: 1; transform: scale(1); } }
+  .photo-tint { position: absolute; inset: 0; background: linear-gradient(90deg, var(--deep) 0%, var(--deep) 40%, rgba(12,26,21,.55) 62%, rgba(12,26,21,.1) 100%); }
+  .member-content { position: relative; z-index: 2; width: min(100%,500px); padding: 44px clamp(24px,4vw,56px); color: #fff; }
+  .member-content.fade-in { animation: contentEnter .5s ease both; }
+  @keyframes contentEnter { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+  .section-kicker { margin: 0 0 20px; font-size: 14px; font-weight: 600; color: var(--signal); }
+  .member-name { font-size: clamp(30px,3.6vw,46px); font-weight: 700; }
+  .member-role { margin: 8px 0 0; font-size: 16px; font-weight: 500; color: var(--signal); }
+  .member-description { margin: 18px 0 20px; color: #d4e0da; max-width: 42ch; min-height: 78px; }
+  .tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 26px; }
+  .tags span { padding: 5px 12px; border-radius: 6px; font-size: 12px; font-weight: 600; letter-spacing: .04em; color: var(--signal); background: rgba(59,224,143,.1); border: 1px solid rgba(59,224,143,.35); }
+  .member-actions { display: flex; align-items: center; gap: 10px; }
+  .arrow-button { width: 44px; height: 44px; display: grid; place-items: center; border-radius: 8px; border: 1px solid rgba(255,255,255,.35); background: transparent; color: #fff; cursor: pointer; transition: background .2s, color .2s; }
+  .arrow-button svg { width: 20px; height: 20px; }
+  .arrow-button:hover { background: var(--signal); color: var(--deep); border-color: var(--signal); }
+  .detail-button { height: 44px; padding: 0 16px; border-radius: 8px; border: 1px solid rgba(255,255,255,.35); background: transparent; color: #fff; font-size: 14px; font-weight: 600; cursor: pointer; white-space: nowrap; transition: background .2s, color .2s, border-color .2s; }
+  .detail-button:hover { background: var(--signal); color: var(--deep); border-color: var(--signal); }
+  .index-indicator { margin-left: 10px; font-size: 14px; font-weight: 600; color: #d4e0da; }
+  .index-separator { color: rgba(255,255,255,.5); }
+  
+  /* Danh sách thành viên */
+  .members-strip { display: flex; align-items: center; gap: 20px; margin: 0 var(--gutter); max-width: 1240px; padding: 20px 0 0; }
+  @media (min-width: 1400px) { .members-strip { margin-inline: auto; } }
+  .strip-heading { margin: 0; font-size: 14px; font-weight: 600; color: var(--ink-soft); white-space: nowrap; }
+  .strip-track-shell { display: flex; align-items: center; gap: 4px; min-width: 0; flex: 1; }
+  .members-track { display: flex; align-items: center; gap: clamp(12px,2vw,28px); padding: 10px 8px; flex: 1; overflow-x: auto; scrollbar-width: none; scroll-snap-type: x proximity; }
+  .members-track::-webkit-scrollbar { display: none; }
+  .person-thumb { appearance: none; border: 0; background: transparent; flex: 0 0 76px; padding: 0; text-align: center; color: var(--ink-soft); cursor: pointer; scroll-snap-align: center; }
+  .person-photo { display: block; width: 56px; height: 56px; margin: 0 auto 6px; padding: 3px; border-radius: 50%; border: 2px solid transparent; transition: border-color .2s, transform .2s; }
+  .person-photo img { display: block; width: 100%; height: 100%; border-radius: 50%; object-fit: cover; object-position: center top; background: #cfdad4; }
+  .person-thumb:hover .person-photo { transform: translateY(-3px); }
+  .person-thumb.active .person-photo { border-color: var(--green); }
+  .person-name { display: block; font-size: 13px; font-weight: 500; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .person-thumb.active .person-name { color: var(--ink); font-weight: 700; }
+  .strip-scroll { width: 32px; height: 40px; flex: none; border: 0; background: transparent; color: var(--ink-soft); font-size: 26px; cursor: pointer; }
+  .strip-scroll:hover { color: var(--green); }
+  
+  /* Khung và tiêu đề biên bản nhóm và ảnh sản phẩm thực hành */
+  .document, .product { padding: clamp(44px,7vw,88px) var(--gutter); max-width: 1320px; margin: 0 auto; }
+  .document h1, .product h1 { font-size: clamp(28px,3.4vw,44px); margin-bottom: 10px; }
+  
+  /* Ảnh sản phẩm thực hành: thẻ card, tự xuống dòng khi màn hình hẹp */
+  .productImg { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 28px; margin-top: 32px; }
+  .productImg figure { text-align: center; margin: 0; overflow: hidden; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); transition: transform .3s ease, box-shadow .3s ease; }
+  .productImg figure:hover { transform: translateY(-6px); box-shadow: 0 18px 40px rgba(12,26,21,.15); }
+  .productImg img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; transition: transform .5s ease; }
+  .productImg figure:hover img { transform: scale(1.04); }
+  .productImg figcaption { padding: 16px 20px; border-top: 1px solid var(--line); font-family: var(--display); font-size: 18px; font-weight: 600; }
+  
+  /* Video đồ án kiểu YouTube */
+  .yt-section { max-width: 1250px; margin: 56px auto 0; padding: 0 var(--gutter); }
+  .yt-section h2 { font-size: clamp(26px,3vw,38px); margin-bottom: 20px; }
+  .yt-player { position: relative; aspect-ratio: 16 / 9; background: #0f0f0f; border-radius: 12px; overflow: hidden; color: #fff; user-select: none; }
+  .yt-player:fullscreen { border-radius: 0; aspect-ratio: auto; }
+  .yt-player video { display: block; width: 100%; height: 100%; object-fit: contain; background: #000; }
+  .yt-logo { position: absolute; top: 14px; right: 14px; z-index: 3; display: flex; align-items: center; gap: 6px; padding: 6px 10px; border-radius: 8px; background: rgba(15,15,15,.7); color: #fff; font: 700 15px var(--display); letter-spacing: -.03em; text-decoration: none; transition: opacity .25s ease; }
+  .yt-logo svg { width: 28px; height: 20px; }
+  .yt-bigplay { position: absolute; inset: 0; margin: auto; z-index: 2; width: 68px; height: 48px; display: grid; place-items: center; border: 0; border-radius: 12px; background: #f00; cursor: pointer; transition: transform .2s ease, opacity .25s ease; }
+  .yt-bigplay:hover { transform: scale(1.08); }
+  .yt-bigplay svg { width: 26px; height: 26px; fill: #fff; }
+  .yt-player.playing .yt-bigplay { opacity: 0; pointer-events: none; }
+  .yt-controls { position: absolute; left: 0; right: 0; bottom: 0; z-index: 2; padding: 36px 12px 8px; background: linear-gradient(transparent, rgba(0,0,0,.8)); transition: opacity .25s ease; }
+  .yt-player.idle.playing .yt-controls, .yt-player.idle.playing .yt-logo { opacity: 0; }
+  .yt-player.idle.playing { cursor: none; }
+  .yt-row { display: flex; align-items: center; gap: 4px; }
+  .yt-spacer { flex: 1; }
+  .yt-btn { width: 40px; height: 40px; display: grid; place-items: center; padding: 0; border: 0; border-radius: 50%; background: none; color: #fff; cursor: pointer; transition: background .2s ease; }
+  .yt-btn:hover { background: rgba(255,255,255,.15); }
+  .yt-btn svg { width: 24px; height: 24px; fill: currentColor; }
+  .i-pause, .i-muted { display: none; }
+  .yt-player.playing .i-play { display: none; }
+  .yt-player.playing .i-pause { display: block; }
+  .yt-player.muted .i-vol { display: none; }
+  .yt-player.muted .i-muted { display: block; }
+  .yt-range { -webkit-appearance: none; appearance: none; height: 4px; margin: 0; border-radius: 2px; background: linear-gradient(to right, #f00 var(--p,0%), rgba(255,255,255,.3) var(--p,0%)); cursor: pointer; }
+  .yt-range::-webkit-slider-thumb { -webkit-appearance: none; width: 13px; height: 13px; border: 0; border-radius: 50%; background: #f00; }
+  .yt-range::-moz-range-thumb { width: 13px; height: 13px; border: 0; border-radius: 50%; background: #f00; }
+  .yt-seek { display: block; width: 100%; margin-bottom: 6px; }
+  .yt-volume { display: flex; align-items: center; }
+  .yt-vol { width: 0; opacity: 0; background: linear-gradient(to right, #fff var(--p,100%), rgba(255,255,255,.3) var(--p,100%)); transition: width .2s ease, opacity .2s ease; }
+  .yt-vol::-webkit-slider-thumb { background: #fff; }
+  .yt-vol::-moz-range-thumb { background: #fff; }
+  .yt-volume:hover .yt-vol, .yt-volume:focus-within .yt-vol { width: 70px; opacity: 1; margin: 0 8px; }
+  .yt-time { margin-left: 8px; font-size: 13px; white-space: nowrap; }
+  .yt-speed { position: relative; }
+  .yt-speed-btn { width: auto; padding: 0 10px; border-radius: 8px; font: 600 14px var(--body); }
+  .yt-menu { position: absolute; right: 0; bottom: 48px; min-width: 120px; padding: 6px 0; border-radius: 10px; background: rgba(28,28,28,.95); }
+  .yt-menu[hidden] { display: none; }
+  .yt-menu button { display: block; width: 100%; padding: 8px 18px; border: 0; background: none; color: #fff; font-size: 14px; text-align: left; cursor: pointer; }
+  .yt-menu button:hover { background: rgba(255,255,255,.12); }
+  .yt-menu button.active { font-weight: 700; color: #ff4e45; }
+  @media (max-width: 600px) {
+    .yt-vol, .yt-volume:hover .yt-vol, .yt-volume:focus-within .yt-vol { display: none; }
+    .yt-btn { width: 36px; height: 36px; }
+    .yt-time { font-size: 12px; margin-left: 4px; }
+    .yt-logo span { display: none; }
+  }
+  
+  /* Footer */
+  .site-footer { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; margin-top: 56px; padding: 24px var(--gutter); border-top: 1px solid var(--line); font-size: 14px; color: var(--ink-soft); }
+  
+  /* Dialog */
+  .note-modal { position: fixed; top: 50%; left: 50%; transform: translate(-50%,-50%); margin: 0; width: min(480px,calc(100% - 36px)); max-height: 90dvh; padding: 40px 36px 32px; border: 0; border-radius: 14px; background: var(--surface); color: var(--ink); box-shadow: 0 30px 90px rgba(12,26,21,.4); }
+  .note-modal::backdrop { background: rgba(12,26,21,.7); backdrop-filter: blur(4px); }
+  .modal-close { position: absolute; right: 16px; top: 10px; border: 0; background: none; font-size: 30px; color: var(--ink-soft); cursor: pointer; }
+  .note-modal h2 { font-size: 28px; margin-bottom: 16px; }
+  .note-modal p { color: var(--ink-soft); }
+  .note-modal .modal-signature { font-family: var(--display); font-weight: 700; color: var(--green); margin-bottom: 0; }
+  
+  /* Dialog thông tin chi tiết thành viên */
+  .member-modal { position: fixed; top: 50%; left: 50%; transform: translate(-50%,-50%); margin: 0; width: min(440px,calc(100% - 36px)); max-height: 90dvh; padding: 36px 32px 28px; border: 0; border-radius: 14px; background: #ffffff; color: var(--ink); box-shadow: 0 30px 90px rgba(12,26,21,.4); }
+  .member-modal::backdrop { background: rgba(12,26,21,.7); backdrop-filter: blur(4px); }
+  .member-modal-header { display: flex; align-items: center; gap: 16px; padding-bottom: 16px; margin-bottom: 16px; border-bottom: 1px solid var(--line); }
+  .member-modal-avatar { width: 64px; height: 64px; border-radius: 12px; object-fit: cover; object-position: center top; border: 2px solid var(--green); flex: none; }
+  .member-modal-header h2 { font-size: 22px; margin: 0 0 4px; color: var(--ink); }
+  .member-modal-role { margin: 0; font-size: 14px; font-weight: 600; color: var(--green); }
+  .member-modal-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+  .member-modal-list li { display: flex; flex-direction: column; gap: 2px; padding: 10px 14px; border-radius: 8px; background: #f5f8f6; font-size: 14px; }
+  .member-modal-list li strong { font-family: var(--display); font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: var(--ink-soft); }
+  .member-modal-list li span { color: var(--ink); }
+  
+  /* Responsive */
+  @media (max-width: 900px) {
+    .site-nav { display: none; }
+    .menu-button { display: flex; margin-left: auto; }
+    .hero { grid-template-columns: 1fr; }
+    .hero h1 { max-width: 18ch; }
+    .steps { grid-template-columns: 1fr; }
+    .steps li, .steps li + li { padding: 24px 0; border-left: 0; }
+    .steps li + li { border-top: 1px solid var(--line); }
+    .member-stage { flex-direction: column; align-items: stretch; }
+    .member-photo-wrap { position: relative; inset: auto; height: 280px; order: -1; }
+    .photo-tint { background: linear-gradient(180deg, rgba(12,26,21,0) 30%, var(--deep) 62%); height: 280px; bottom: auto; }
+    .member-content { width: 100%; margin-top: -40px; padding-top: 0; }
+    .strip-heading { display: none; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .scan, .live-dot { animation: none; }
+    .member-content.fade-in, .member-photo-wrap.fade-in .member-photo { animation: none; }
+  }
